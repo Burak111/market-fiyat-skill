@@ -1,0 +1,6 @@
+{
+  "name": "market-fiyat",
+  "version": "1.0.0",
+  "description": "Türkiye'deki market fiyatlarını toplar, haftalık Excel üretir ve alışveriş listesi için birim fiyat ve kaliteye göre market önerir.",
+  "keywords": ["market", "fiyat", "alışveriş", "türkiye", "grocery", "excel"]
+}

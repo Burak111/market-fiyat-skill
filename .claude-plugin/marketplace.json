@@ -1,0 +1,11 @@
+{
+  "name": "market-fiyat",
+  "owner": { "name": "market-fiyat" },
+  "plugins": [
+    {
+      "name": "market-fiyat",
+      "source": "./",
+      "description": "Türkiye'deki market fiyatlarını toplar, haftalık Excel üretir ve alışveriş listesi için market önerir."
+    }
+  ]
+}

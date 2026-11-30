@@ -1,0 +1,153 @@
+[
+ {
+  "ad": "Yumurta (30'lu)",
+  "miktar": 30,
+  "birim": "adet",
+  "ara": "yumurta",
+  "haric": "erişte|makarna|çikolata|noodle|bıldırcın|kinder|joy|sürpriz|mayonez|kek|boya|şampuan|mama|toz"
+ },
+ {
+  "ad": "Domates",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "^(salkım |dallı |sofralık |kahvaltılık )?domates( salkım| dallı| antalya| taze)?( kg| 1 kg|$)",
+  "haric": "çeri|cherry|kokteyl|pembe|kurus|salça",
+  "kalite": true
+ },
+ {
+  "ad": "Salatalık",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "^(çengelköy )?salatalık( kg| 1 kg|$)",
+  "haric": "turşu|kornişon",
+  "kalite": true
+ },
+ {
+  "ad": "Patates",
+  "miktar": 2,
+  "birim": "kg",
+  "ara": "^patates( taze| yemeklik)?( file)?( kg| 1 kg| 2 kg| 3 kg|$)",
+  "haric": "tatlı|baby|cips|kızart|dondur"
+ },
+ {
+  "ad": "Kuru soğan",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "^(kuru soğan|soğan kuru|soğan yemeklik)",
+  "haric": "halka|cips|toz"
+ },
+ {
+  "ad": "Yerli muz",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "^(yerli muz|muz yerli)",
+  "haric": ""
+ },
+ {
+  "ad": "Yarım yağlı süt 1 L (2 adet)",
+  "miktar": 2,
+  "birim": "L",
+  "ara": "(yarım yağlı|%1[.,]5).*süt|süt.*(yarım yağlı|%1[.,]5)",
+  "haric": "laktozsuz|aromalı|kakaolu|çilekli|muzlu|bebe|toz|kahve|keçi|organik|200 ml|180 ml|4x|6x|1/2|0[.,]5"
+ },
+ {
+  "ad": "Labne",
+  "miktar": 400,
+  "birim": "g",
+  "ara": "labne",
+  "haric": "poğaça|börek|açma|simit|kraker|laktozsuz|light|organik|sürülebilir krem",
+  "kalite": true
+ },
+ {
+  "ad": "Beyaz peynir",
+  "miktar": 500,
+  "birim": "g",
+  "ara": "beyaz peynir",
+  "haric": "börek|poğaça|açma|simit|kraker|gözleme|pide|tost|sandviç|light|laktozsuz|keçi|koyun|krem|sürülebilir|dilim|organik",
+  "kalite": true
+ },
+ {
+  "ad": "Kaşar peyniri",
+  "miktar": 500,
+  "birim": "g",
+  "ara": "kaşar",
+  "haric": "dilim|tost|rende|pizza|börek|ekmek|simit|poğaça|kraker|eski|göbek|sos|krem|gözleme|light|örgü|tel|sandviç|salam|cheddar|kaşarlı|burger|hamburger",
+  "kalite": true
+ },
+ {
+  "ad": "Siyah zeytin",
+  "miktar": 500,
+  "birim": "g",
+  "ara": "siyah zeytin|zeytin.*siyah|gemlik",
+  "haric": "yağ|ezme|pasta|kraker|dilim|halka|çekirdeksiz",
+  "kalite": true
+ },
+ {
+  "ad": "Fındık kreması",
+  "miktar": 400,
+  "birim": "g",
+  "ara": "fındık krem|kakaolu fındık|nutella|fındıklı krema|sarelle|nocciolata|fındık ezme",
+  "haric": "bisküvi|gofret|kek|dondurma|çikolata bar|kruvasan|kurabiye|bar\\b",
+  "icerik": "fındık",
+  "kalite": true
+ },
+ {
+  "ad": "Dana kıyma",
+  "miktar": 500,
+  "birim": "g",
+  "ara": "dana.*kıyma|kıyma.*dana",
+  "haric": "köfte|pide|börek|döner|mantı|sos|dondur|donuk|kuzu",
+  "kalite": true
+ },
+ {
+  "ad": "Tavuk göğüs / bonfile",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "piliç.*(bonfile|göğüs|fileto)|tavuk.*(bonfile|göğüs|fileto)|(bonfile|göğüs).*piliç",
+  "haric": "pane|nugget|döner|marine|füme|jambon|salam|çıtır|kaplama|soslu|julyen|sote|şiş|kebap|baharat|izgara|ızgara|haşlanmış|dilimli|parmak|kanat|but|pesto|köri|dondur|donuk|kuşbaşı",
+  "kalite": true
+ },
+ {
+  "ad": "Makarna (2 paket)",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "makarna|spagetti|penne|fusilli|burgu|kelebek",
+  "haric": "salata|sos|hazır|kap|bardak|tam buğday|glutensiz|organik|mantı|erişte|bebek|yumurtalı|noodle|lazanya"
+ },
+ {
+  "ad": "Baldo pirinç",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "baldo",
+  "haric": "hazır|pilav|kap"
+ },
+ {
+  "ad": "Ayçiçek yağı",
+  "miktar": 2,
+  "birim": "L",
+  "ara": "ayçiçek",
+  "haric": "çekirdek|margarin|mayonez|krem|kek|bisküvi|cips|sabun"
+ },
+ {
+  "ad": "Siyah çay",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "(rize|tiryaki|harman|filiz|turist|siyah|yellow label|kaçkar|altınbaş).*çay|çay.*(rize|tiryaki|harman|filiz|siyah)",
+  "haric": "yeşil|bitki|poşet|demlik|bardak|buzlu|ice|aromalı|form|kupa|bergamot|earl"
+ },
+ {
+  "ad": "Sade yoğurt",
+  "miktar": 1,
+  "birim": "kg",
+  "ara": "yoğurt",
+  "haric": "meyveli|süzme|ayran|kefir|içilebilir|light|probiyotik|çilek|bebe|vanilya|krem|aromalı|protein|keçi|laktozsuz|organik|cup|kase|granola|labne|quark|activia|yunan",
+  "kalite": true
+ },
+ {
+  "ad": "Bulaşık deterjanı (sıvı)",
+  "miktar": 1500,
+  "birim": "ml",
+  "ara": "bulaşık",
+  "haric": "makine|tablet|kapsül|tuz|parlatıcı|temizleyici|eldiven|süngeri|bez|fırça|teli|kurutma|tozu|jel ultra"
+ }
+]
